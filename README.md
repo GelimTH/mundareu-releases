@@ -4,9 +4,9 @@
 
 Sandbox de voxels em primeira pessoa, brasileiro da raiz à copa, para jogar só ou em roda de até oito pessoas. Um arquivo só, para Windows 10 e 11 de 64 bits, sem instalar nada.
 
-**[Baixar o Mundaréu 1.2.0](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe)** · [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
+**[Baixar o Mundaréu 1.3.0](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe)** · [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
 
-![Moinho de pinho na mata de araucária, entre ipês floridos](imagens/moinho-no-pinhal.jpg)
+![A capa de "Vida no Mato": folheto com tamanduá e filhote, tabuleta de galhos e folhagem em volta](imagens/capa.jpg)
 
 ## Instalar
 
@@ -22,26 +22,30 @@ Get-FileHash .\mundareu.exe
 
 ## Atualizar
 
-Quem já joga não precisa baixar de novo: com internet, a capa avisa quando sai versão nova, mostra o que mudou e troca o executável sozinha. Preferindo à mão, substitua só o `mundareu.exe`. A pasta `saves` fica como está.
+Quem já joga não precisa baixar de novo: com internet, a capa avisa quando sai versão nova, mostra o que mudou, troca o executável e reabre o jogo. Preferindo à mão, substitua só o `mundareu.exe`. A pasta `saves` fica como está.
 
-## O que há de novo na 1.2.0
+Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. Feche-o e abra o `mundareu.exe` de novo: ele já vai estar na 1.3.0.
 
-| ![Tocha na mão esquerda, picareta na direita](imagens/mao-esquerda.jpg) | ![Peixe grande correndo com a linha](imagens/pesca.jpg) |
+## O que há de novo na 1.3.0: Vida no Mato
+
+![Tamanduá-bandeira e filhote entre as árvores tortas do cerrado](imagens/galhos.jpg)
+
+- **Árvores de galhos abertos,** que afinam e se dividem até a copa, com um jeito para cada espécie.
+- **Carinho e filhotes** para os bichos que você amansar.
+- **Bicho que repara em bicho,** e vila que repara nos dois.
+- **Formigueiros e cupinzeiros vivos,** e quem vive deles.
+- **Boto-cor-de-rosa** nos rios.
+- **Capa nova,** toda animada.
+- A atualização pela capa agora fecha o jogo antigo e abre o novo sozinha, também no Windows 10.
+
+| ![Mão aberta fazendo carinho numa capivara mansa](imagens/carinho.jpg) | ![Boto-cor-de-rosa saltando no rio ao entardecer](imagens/boto.jpg) |
 |---|---|
-
-- **Mão esquerda** para tocha e lampião, enquanto a direita trabalha.
-- **Ofício com as arcas em volta:** a bancada usa também o que está guardado por perto.
-- **Achado de cada um:** em roda, cada pessoa tem a sua parte nos baús do mundo.
-- **Pesca** com briga de verdade, perto ou longe da margem.
-- **Rede de dois blocos**, **moinhos refeitos**, cercas que encostam em tudo, câmera nos Ajustes e bola de argila para atirar nos amigos.
-- **Quatro níveis de imagem**, do leve ao épico. Placa integrada ao processador já começa no leve.
-- Sete correções, da rede em roda aos raios de sol em caverna.
 
 A lista inteira está na [página da versão](https://github.com/GelimTH/mundareu-releases/releases/latest).
 
 ## O jogo
 
-![Cerrado de chapada de manhã, com araras no céu](imagens/cerrado.jpg)
+![Cerrado de chapada de manhã](imagens/cerrado.jpg)
 
 Você acorda numa rede, no meio do mato, com um folheto de cordel em branco no bolso. Ele vai se escrevendo conforme o que você vê, aprende e faz. A terra também anota.
 
@@ -49,7 +53,8 @@ Você acorda numa rede, no meio do mato, com um folheto de cordel em branco no b
 - **Ofícios da terra:** taipa, adobe, forno de barro, forja, tacho; dez lavouras e doze árvores que se plantam.
 - **Vilas com gente** que troca, ensina, conta causo e lembra de você.
 - **Canoa e jangada** com vento e correnteza, e **engenhos de madeira** movidos a água, vento e braço.
-- **Do seu jeito:** sobrevivência em três durezas ou modo livre, trocáveis quando quiser.
+- **Pesca** com briga de verdade: o peixe corre, cansa e tenta escapar na beira.
+- **Do seu jeito:** sobrevivência em três durezas ou modo livre, trocáveis quando quiser, e quatro níveis de imagem, do leve ao épico.
 
 | ![Roda d'água, eixos, guincho e moinho trabalhando](imagens/engenhos.jpg) | ![Jangada com vela, arca e lampião no pantanal](imagens/jangada.jpg) |
 |---|---|
