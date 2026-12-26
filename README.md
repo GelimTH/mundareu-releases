@@ -4,7 +4,7 @@
 
 Sandbox de voxels em primeira pessoa, brasileiro da raiz à copa, para jogar só ou em roda de até oito pessoas. Um arquivo só, para Windows 10 e 11 de 64 bits, sem instalar nada.
 
-**[Baixar o Mundaréu 1.3.2](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe)** · [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
+**[Baixar o Mundaréu 1.3.3](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe)** · [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
 
 ![A capa de "Vida no Mato": folheto com tamanduá e filhote, tabuleta de galhos e folhagem em volta](imagens/capa.jpg)
 
@@ -26,12 +26,23 @@ Quem já joga não precisa baixar de novo: com internet, a capa avisa quando sai
 
 Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. Feche-o e abra o `mundareu.exe` de novo: ele já vai estar na versão nova.
 
-## O que há de novo na 1.3.2
+## O que há de novo na 1.3.3
+
+![Folha de configurações do controle, com sensibilidade, zona morta e o que faz cada botão](imagens/controle.jpg)
+
+- **Teclas do seu jeito** e **controle de Xbox ou PlayStation:** as dicas na tela acompanham o aparelho que está na sua mão.
+- **Vídeo integrado mais folgado:** nitidez automática que procura manter 60 quadros por segundo.
+- **Radar de sons,** opcional, para quem joga sem ouvir.
+- **Importar mundo** de outra pasta, por botão ou arrastando.
+- **Arcas que abrem a tampa, calha que carrega,** mapa no M, e uma dúzia de consertos.
+
+![Radar de sons em volta da mira, com um sinal para cada direção](imagens/radar.jpg)
+
+## Árvores novas, da 1.3.2
 
 ![Ipê-amarelo florido na beira de uma lagoa do pantanal](imagens/galhos.jpg)
 
-- **Todas as árvores redesenhadas:** tronco a prumo, que afina da base larga ao topo, galhos curtos junto das folhas e copa cheia, com um jeito para cada espécie.
-- **Mão do carinho** mais simples, no braço de bloco de sempre.
+Tronco a prumo, que afina da base larga ao topo, galhos curtos junto das folhas e copa cheia, com um jeito para cada espécie.
 
 ## Vida no Mato, da 1.3.0
 
@@ -58,7 +69,7 @@ Você acorda numa rede, no meio do mato, com um folheto de cordel em branco no b
 - **Vilas com gente** que troca, ensina, conta causo e lembra de você.
 - **Canoa e jangada** com vento e correnteza, e **engenhos de madeira** movidos a água, vento e braço.
 - **Pesca** com briga de verdade: o peixe corre, cansa e tenta escapar na beira.
-- **Do seu jeito:** sobrevivência em três durezas ou modo livre, trocáveis quando quiser, e quatro níveis de imagem, do leve ao épico.
+- **Do seu jeito:** sobrevivência em três durezas ou modo livre, trocáveis quando quiser, quatro níveis de imagem, do leve ao épico, e teclado, mouse ou controle.
 
 | ![Roda d'água, eixos, guincho e moinho trabalhando](imagens/engenhos.jpg) | ![Jangada com vela, arca e lampião no pantanal](imagens/jangada.jpg) |
 |---|---|
