@@ -4,7 +4,7 @@
 
 Sandbox de voxels em primeira pessoa, brasileiro da raiz à copa, para jogar só ou em roda de até oito pessoas. Um arquivo só, para Windows 10 e 11 de 64 bits, sem instalar nada.
 
-**[Baixar o Mundaréu 1.3.0](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe)** · [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
+**[Baixar o Mundaréu 1.3.1](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe)** · [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
 
 ![A capa de "Vida no Mato": folheto com tamanduá e filhote, tabuleta de galhos e folhagem em volta](imagens/capa.jpg)
 
@@ -24,13 +24,17 @@ Get-FileHash .\mundareu.exe
 
 Quem já joga não precisa baixar de novo: com internet, a capa avisa quando sai versão nova, mostra o que mudou, troca o executável e reabre o jogo. Preferindo à mão, substitua só o `mundareu.exe`. A pasta `saves` fica como está.
 
-Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. Feche-o e abra o `mundareu.exe` de novo: ele já vai estar na 1.3.0.
+Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. Feche-o e abra o `mundareu.exe` de novo: ele já vai estar na versão nova.
 
-## O que há de novo na 1.3.0: Vida no Mato
+## O que há de novo na 1.3.1
 
-![Tamanduá-bandeira e filhote entre as árvores tortas do cerrado](imagens/galhos.jpg)
+![Ipê-amarelo e árvores tortas do cerrado, com galhos em ângulo reto](imagens/galhos.jpg)
 
-- **Árvores de galhos abertos,** que afinam e se dividem até a copa, com um jeito para cada espécie.
+- **Árvores em ângulo reto:** tronco, raiz e galho em degraus de 90°, que afinam da base às pontas e sustentam a copa à vista, com um jeito para cada espécie.
+- **Mão do carinho** mais simples, no braço de bloco de sempre.
+
+## Vida no Mato, da 1.3.0
+
 - **Carinho e filhotes** para os bichos que você amansar.
 - **Bicho que repara em bicho,** e vila que repara nos dois.
 - **Formigueiros e cupinzeiros vivos,** e quem vive deles.
@@ -38,7 +42,7 @@ Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. F
 - **Capa nova,** toda animada.
 - A atualização pela capa agora fecha o jogo antigo e abre o novo sozinha, também no Windows 10.
 
-| ![Mão aberta fazendo carinho numa capivara mansa](imagens/carinho.jpg) | ![Boto-cor-de-rosa saltando no rio ao entardecer](imagens/boto.jpg) |
+| ![Mão fazendo carinho numa capivara mansa](imagens/carinho.jpg) | ![Boto-cor-de-rosa saltando no rio ao entardecer](imagens/boto.jpg) |
 |---|---|
 
 A lista inteira está na [página da versão](https://github.com/GelimTH/mundareu-releases/releases/latest).
