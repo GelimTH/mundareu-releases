@@ -4,11 +4,11 @@
 
 Sandbox de voxels em primeira pessoa, brasileiro da raiz à copa, para jogar só ou em roda de até oito pessoas. No computador, um arquivo só, para Windows 10 e 11 de 64 bits, sem instalar nada. No celular, um APK para Android. Os dois jogam juntos, no mesmo mundo.
 
-**Baixar o Mundaréu 1.3.8: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
+**Baixar o Mundaréu 1.4.0: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
 
 [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
 
-![A capa de "Vida no Mato": folheto com tamanduá e filhote, tabuleta de galhos e folhagem em volta](imagens/capa.jpg)
+![A capa de "O Mato Escuta": folheto com lua cheia, onça no galho e fogueira entre as casas, sobre uma esteira trançada](imagens/capa.jpg)
 
 ## Instalar no computador
 
@@ -41,24 +41,29 @@ Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. F
 
 No celular, o mesmo aviso chama o navegador, que baixa o arquivo novo. Toque nele: entra por cima do velho, com os mundos no lugar. Não desinstale para atualizar, porque desinstalar apaga os mundos.
 
-## O que há de novo na 1.3.8
+## O que há de novo na 1.4.0, O Mato Escuta
 
-Jogar no celular ficou mais fácil, e subir degrau também.
+O mato ganhou gente, e essa gente repara em você.
 
-- **Personalizar HUD:** arraste cada botão de toque para onde o seu dedo alcança, e mude o tamanho e a opacidade de um por um.
-- **Dividir mira:** uma cruz no meio da tela em qualquer modo de toque, com botões de bater e de usar, como no PC.
-- **Pulo automático:** andando para a frente, você sobe sozinho o degrau de um bloco. Já vem ligado, no PC e no celular, e se desliga nas Configurações.
-- **Pular em tela curva:** o botão saiu da beirada, cresceu e responde até ao toque mais rápido.
-- **Botões novos:** moldura de madeira, desenho colorido, e a tela mais livre para o mundo.
+- **Vilas novas:** quatro jeitos de vila, da palafita na água ao arraial de taipa, cada uma assentada no terreno em que nasceu. Algumas têm capelinha e cemitério.
+- **Aldeias:** quatro desenhos, inspirados em como moram povos de verdade do Xingu, do Cerrado, das várzeas e da serra. A terra em volta é deles: chegue com respeito.
+- **Gente nova e balões de fala:** quem cura, quem vive do rio e quem só está de passagem. Cada terra tem o seu jeito de falar, e o que se diz aparece em cima da cabeça de quem disse.
+- **Sentar e dormir com calma:** banco, degrau e tronco deitado servem de assento, e na rede os olhos se fecham aos poucos.
+- **Modo foto:** uma câmera solta, com lente, distância e linhas de terços. No celular, a foto vai para a galeria.
+- **Mais corpo em tudo:** nuvens com volume em três níveis, armas e vara em três dimensões na mão, tocha que se inclina na parede e lampião que pende do teto.
 
-| ![No celular: alavanca de corda, botões de madeira e a cruz no meio da tela](imagens/hud_celular.jpg) | ![Personalizar HUD: um botão escolhido, com as réguas de tamanho e opacidade](imagens/personalizar_celular.jpg) |
+Vila e aldeia novas nascem só em terra que o seu mundo ainda não mostrou. Ande para longe, ou comece outro: o que você já construiu e conheceu fica como está.
+
+| ![Vila de palafitas num braço de rio do pantanal, com telhados de telha e ipês-roxos em volta](imagens/vila.jpg) | ![Aldeia no cerrado ao cair da noite: gente sentada em roda, em volta do fogo](imagens/aldeia.jpg) |
 |---|---|
-| ![No computador: quem entrou pelo celular está ali, de camisa azul, e fala na conversa](imagens/junto_pc.jpg) | ![A capa no celular](imagens/capa_celular.jpg) |
+| ![Praça de vila à noite, com bandeirinhas, capela e gente em volta da fogueira](imagens/praca.jpg) | ![Um contador de causos sentado na praça da vila, com um balão de fala em cima da cabeça](imagens/balao.jpg) |
+| ![Modo foto: a câmera solta, com as réguas de lente e distância embaixo](imagens/modo_foto.jpg) | ![A capa no celular](imagens/capa_celular.jpg) |
 
 A lista inteira está na [página da versão](https://github.com/GelimTH/mundareu-releases/releases/latest).
 
 ## Antes disso, em Vida no Mato
 
+- **1.3.8:** botões de toque que se arrastam para onde o dedo alcança, cruz no meio da tela em qualquer modo e pulo automático.
 - **1.3.7:** o Mundaréu no celular, na mesma roda do computador, com três jeitos de jogar com os dedos.
 - **1.3.6:** biomas extensos para quem quer terra maior, conversa com histórico, fogo amigo se a roda quiser e uma leva de consertos.
 - **1.3.5:** rodas que se acham sozinhas na rede, lugares salvos e chat de voz para quem quiser.
@@ -67,8 +72,9 @@ A lista inteira está na [página da versão](https://github.com/GelimTH/mundare
 - **1.3.2:** árvores redesenhadas, com um jeito para cada espécie.
 - **1.3.0:** carinho e filhotes para os bichos que você amansar, bicho que repara em bicho, formigueiros vivos, boto-cor-de-rosa nos rios e capa animada.
 
-| ![A conversa aberta: falas de cada pessoa, avisos do jogo e o campo de escrever](imagens/conversa.jpg) | ![Novo mundo: modo, dificuldade e a escolha entre a terra de sempre e os biomas extensos](imagens/terra.jpg) |
+| ![No celular: alavanca de corda, botões de madeira e a cruz no meio da tela](imagens/hud_celular.jpg) | ![Personalizar HUD: um botão escolhido, com as réguas de tamanho e opacidade](imagens/personalizar_celular.jpg) |
 |---|---|
+| ![A conversa aberta: falas de cada pessoa, avisos do jogo e o campo de escrever](imagens/conversa.jpg) | ![Novo mundo: modo, dificuldade e a escolha entre a terra de sempre e os biomas extensos](imagens/terra.jpg) |
 | ![Entrar em rede: rodas achadas na rede, com nome do mundo, quem abriu, gente, sinal e cadeado](imagens/entrar.jpg) | ![Folha Voz das Configurações, com o teste do microfone](imagens/voz.jpg) |
 | ![Guia "Como se joga" em abas, com cartões ilustrados](imagens/guia.jpg) | ![Laudo do teste de desempenho, com as quatro cenas e o conselho de nível](imagens/desempenho.jpg) |
 | ![Jangada com a vela aberta e o vento riscado no ar](imagens/vento.jpg) | ![Os três pontos de puxada do arco, do começo à corda toda atrás](imagens/arco.jpg) |
@@ -82,7 +88,7 @@ Você acorda numa rede, no meio do mato, com um folheto de cordel em branco no b
 
 - **Nove terras:** igapó, mata atlântica, cerrado de chapada, caatinga, pantanal, araucária, lençóis, mangue e mar, cada uma com relevo, solo, bichos e clima próprios.
 - **Ofícios da terra:** taipa, adobe, forno de barro, forja, tacho; doze lavouras e quinze árvores que se plantam.
-- **Vilas com gente** que troca, ensina, conta causo e lembra de você.
+- **Vilas e aldeias com gente** que troca, ensina, conta causo e lembra de você.
 - **Canoa e jangada** com vento e correnteza, e **engenhos de madeira** movidos a água, vento e braço.
 - **Pesca** com briga de verdade: o peixe corre, cansa e tenta escapar na beira.
 - **Do seu jeito:** sobrevivência em três durezas ou modo livre, trocáveis quando quiser, quatro níveis de imagem, do Leve ao Épico, e teclado, mouse, controle ou os dedos.
@@ -95,7 +101,9 @@ Você acorda numa rede, no meio do mato, com um folheto de cordel em branco no b
 1. Quem tem o mundo abre a Pausa e escolhe **Abrir para a rede**.
 2. Os outros, na capa, escolhem **Entrar em rede**. Na mesma rede, de casa ou por Radmin, ZeroTier e parecidos, a roda já está na lista; por túnel com endereço próprio, como o Playit, use **Conexão direta**.
 
-Cabem até oito pessoas, no PC ou no celular, e todas precisam da mesma versão. Se a roda não aparecer na lista, a **Conexão direta** entra do mesmo jeito, com o endereço que a folha de quem abriu mostra. O chat de voz é opcional e, por enquanto, só no PC: cada um liga o seu na Pausa.
+Cabem até oito pessoas, no PC ou no celular, e todas precisam da mesma versão, no caso a 1.4.0. Se a roda não aparecer na lista, a **Conexão direta** entra do mesmo jeito, com o endereço que a folha de quem abriu mostra. O chat de voz é opcional e, por enquanto, só no PC: cada um liga o seu na Pausa.
+
+![No computador: quem entrou pelo celular está ali, de camisa azul, e fala na conversa](imagens/junto_pc.jpg)
 
 ## Requisitos
 
