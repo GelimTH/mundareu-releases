@@ -26,9 +26,10 @@ Get-FileHash .\mundareu.exe
 
 Precisa de Android 8 em diante, em aparelho de 64 bits com Vulkan.
 
-1. No navegador do celular, baixe o [`mundareu.apk`](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk) e toque no arquivo.
-2. O Android pergunta se o navegador pode instalar aplicativos. Permita, instale e desligue a permissão em seguida.
-3. Abra o Mundaréu. Ele só pede licença de internet, e joga-se sem ela.
+1. No navegador do celular, baixe o [`mundareu.apk`](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk). Ele avisa que o arquivo pode ser nocivo, como avisa de todo APK: confira que vem de `github.com` e toque em **Baixar mesmo assim**.
+2. Toque no arquivo. Na primeira vez, o Android pergunta se o navegador pode instalar aplicativos: permita, instale e desligue a permissão em seguida.
+3. Se o Play Protect recomendar a verificação, toque em **Verificar app** e depois em **Instalar**.
+4. Abra o Mundaréu. Ele só pede licença de internet, e joga-se sem ela.
 
 Não é preciso desligar o Play Protect nem ligar opção de desenvolvedor. Se alguém pedir isso, não é daqui. A soma do arquivo está em `mundareu.apk.sha256.txt`, na página da versão.
 
