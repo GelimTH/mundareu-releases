@@ -4,7 +4,7 @@
 
 Sandbox de voxels em primeira pessoa, brasileiro da raiz à copa, para jogar só ou em roda de até oito pessoas. No computador, um arquivo só, para Windows 10 e 11 de 64 bits, sem instalar nada. No celular, um APK para Android. Os dois jogam juntos, no mesmo mundo.
 
-**Baixar o Mundaréu 1.3.7: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
+**Baixar o Mundaréu 1.3.8: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
 
 [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
 
@@ -41,24 +41,25 @@ Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. F
 
 No celular, o mesmo aviso chama o navegador, que baixa o arquivo novo. Toque nele: entra por cima do velho, com os mundos no lugar. Não desinstale para atualizar, porque desinstalar apaga os mundos.
 
-## O que há de novo na 1.3.7
+## O que há de novo na 1.3.8
 
-O Mundaréu chegou ao celular. É o mesmo jogo, no mesmo mundo.
+Jogar no celular ficou mais fácil, e subir degrau também.
 
-- **PC e celular na mesma roda:** quem está no computador e quem está no telefone jogam juntos, em qualquer mistura.
-- **Três jeitos de jogar com os dedos:** Toque, Mira e Setas, com tamanho e tinta dos botões à escolha.
-- **Telas feitas para o dedo:** letra maior, botão que se acerta de primeira e lista que rola com arrasto.
-- **A roda espera por você:** se a ligação cair no meio, o jogo tenta voltar sozinho por quase um minuto.
-- **Notas fáceis de ler:** o aviso de versão nova separa o que é novidade, ajuste e conserto, no PC e no celular.
+- **Personalizar HUD:** arraste cada botão de toque para onde o seu dedo alcança, e mude o tamanho e a opacidade de um por um.
+- **Dividir mira:** uma cruz no meio da tela em qualquer modo de toque, com botões de bater e de usar, como no PC.
+- **Pulo automático:** andando para a frente, você sobe sozinho o degrau de um bloco. Já vem ligado, no PC e no celular, e se desliga nas Configurações.
+- **Pular em tela curva:** o botão saiu da beirada, cresceu e responde até ao toque mais rápido.
+- **Botões novos:** moldura de madeira, desenho colorido, e a tela mais livre para o mundo.
 
-| ![No computador: quem entrou pelo celular está ali, de camisa azul, e fala na conversa](imagens/junto_pc.jpg) | ![No celular, no mesmo mundo: quem abriu a roda, de camisa vermelha, com a alavanca e os botões de toque em volta](imagens/junto_celular.jpg) |
+| ![No celular: alavanca de corda, botões de madeira e a cruz no meio da tela](imagens/hud_celular.jpg) | ![Personalizar HUD: um botão escolhido, com as réguas de tamanho e opacidade](imagens/personalizar_celular.jpg) |
 |---|---|
-| ![A mochila no celular, com os botões de largar e de mão esquerda](imagens/mochila_celular.jpg) | ![A capa no celular](imagens/capa_celular.jpg) |
+| ![No computador: quem entrou pelo celular está ali, de camisa azul, e fala na conversa](imagens/junto_pc.jpg) | ![A capa no celular](imagens/capa_celular.jpg) |
 
 A lista inteira está na [página da versão](https://github.com/GelimTH/mundareu-releases/releases/latest).
 
 ## Antes disso, em Vida no Mato
 
+- **1.3.7:** o Mundaréu no celular, na mesma roda do computador, com três jeitos de jogar com os dedos.
 - **1.3.6:** biomas extensos para quem quer terra maior, conversa com histórico, fogo amigo se a roda quiser e uma leva de consertos.
 - **1.3.5:** rodas que se acham sozinhas na rede, lugares salvos e chat de voz para quem quiser.
 - **1.3.4:** telas com desenho e cor, controle completo com navegação por foco, teste de desempenho, mais vida no rio, roça e pomar novos, vento que se vê e arco em três pontos.
