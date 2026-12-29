@@ -4,7 +4,7 @@
 
 Sandbox de voxels em primeira pessoa, brasileiro da raiz à copa, para jogar só ou em roda de até oito pessoas. Um arquivo só, para Windows 10 e 11 de 64 bits, sem instalar nada.
 
-**[Baixar o Mundaréu 1.3.5](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe)** · [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
+**[Baixar o Mundaréu 1.3.6](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe)** · [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
 
 ![A capa de "Vida no Mato": folheto com tamanduá e filhote, tabuleta de galhos e folhagem em volta](imagens/capa.jpg)
 
@@ -26,29 +26,31 @@ Quem já joga não precisa baixar de novo: com internet, a capa avisa quando sai
 
 Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. Feche-o e abra o `mundareu.exe` de novo: ele já vai estar na versão nova.
 
-## O que há de novo na 1.3.5
+## O que há de novo na 1.3.6
 
-![Entrar em rede: rodas achadas na rede, com nome do mundo, quem abriu, gente, sinal e cadeado](imagens/entrar.jpg)
+Uma versão de consertos e acabamento, com três pedidos de quem joga.
 
-- **Rodas que se acham sozinhas:** quem abre o mundo aparece na lista de quem está na mesma rede, de casa ou por Radmin, ZeroTier e parecidos. É clicar e entrar.
-- **Salvos e recentes,** para voltar a um lugar sem digitar endereço, e **Conexão direta** para os túneis.
-- **Chat de voz, para quem quiser:** desligado de fábrica, por proximidade ou de todo lugar, com tecla para falar ou microfone aberto, teste do microfone e botão para calar cada pessoa.
-- **Consertos:** a seta do mouse volta sempre que você larga o controle, e Ver longe limpa a tela de novo.
+- **Biomas extensos:** ao criar um mundo, dá para escolher uma terra em que cada bioma vai três vezes mais longe e as serras sobem mais.
+- **Conversa com histórico:** **T** abre, só ou em roda, e nela fica tudo o que passou por escrito: falas, avisos e conquistas.
+- **Fogo amigo, se a roda quiser:** vem desligado, e quem abriu liga e desliga quando quiser.
+- **Consertos:** ninguém mais fica preso ao abrir a conversa andando, o chiado que crescia com o tempo de jogo acabou, e ferramentas e armas voltam ao tamanho certo na mão de quem joga com você.
 
-| ![Folha Voz das Configurações, com o teste do microfone](imagens/voz.jpg) | ![A roda vista por dentro: quem está, quem fala e o botão de calar](imagens/roda.jpg) |
+| ![A conversa aberta: falas de cada pessoa, avisos do jogo e o campo de escrever](imagens/conversa.jpg) | ![Novo mundo: modo, dificuldade e a escolha entre a terra de sempre e os biomas extensos](imagens/terra.jpg) |
 |---|---|
 
 A lista inteira está na [página da versão](https://github.com/GelimTH/mundareu-releases/releases/latest).
 
 ## Antes disso, em Vida no Mato
 
+- **1.3.5:** rodas que se acham sozinhas na rede, lugares salvos e chat de voz para quem quiser.
 - **1.3.4:** telas com desenho e cor, controle completo com navegação por foco, teste de desempenho, mais vida no rio, roça e pomar novos, vento que se vê e arco em três pontos.
 - **1.3.3:** teclas à escolha, radar de sons para quem joga sem ouvir, mundo importado de outra pasta, arcas que abrem a tampa e calha que carrega.
 - **1.3.2:** árvores redesenhadas, com um jeito para cada espécie.
 - **1.3.0:** carinho e filhotes para os bichos que você amansar, bicho que repara em bicho, formigueiros vivos, boto-cor-de-rosa nos rios e capa animada.
 
-| ![Guia "Como se joga" em abas, com cartões ilustrados](imagens/guia.jpg) | ![Laudo do teste de desempenho, com as quatro cenas e o conselho de nível](imagens/desempenho.jpg) |
+| ![Entrar em rede: rodas achadas na rede, com nome do mundo, quem abriu, gente, sinal e cadeado](imagens/entrar.jpg) | ![Folha Voz das Configurações, com o teste do microfone](imagens/voz.jpg) |
 |---|---|
+| ![Guia "Como se joga" em abas, com cartões ilustrados](imagens/guia.jpg) | ![Laudo do teste de desempenho, com as quatro cenas e o conselho de nível](imagens/desempenho.jpg) |
 | ![Jangada com a vela aberta e o vento riscado no ar](imagens/vento.jpg) | ![Os três pontos de puxada do arco, do começo à corda toda atrás](imagens/arco.jpg) |
 | ![Mão fazendo carinho numa capivara mansa](imagens/carinho.jpg) | ![Ipê-amarelo florido na beira de uma lagoa do pantanal](imagens/galhos.jpg) |
 
