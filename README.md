@@ -4,7 +4,7 @@
 
 Sandbox de voxels em primeira pessoa, brasileiro da raiz à copa, para jogar só ou em roda de até oito pessoas. No computador, um arquivo só, para Windows 10 e 11 de 64 bits, sem instalar nada. No celular, um APK para Android. Os dois jogam juntos, no mesmo mundo.
 
-**Baixar o Mundaréu 1.4.0: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
+**Baixar o Mundaréu 1.4.1: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
 
 [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
 
@@ -41,28 +41,26 @@ Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. F
 
 No celular, o mesmo aviso chama o navegador, que baixa o arquivo novo. Toque nele: entra por cima do velho, com os mundos no lugar. Não desinstale para atualizar, porque desinstalar apaga os mundos.
 
-## O que há de novo na 1.4.0, O Mato Escuta
+## O que há de novo na 1.4.1
 
-O mato ganhou gente, e essa gente repara em você.
+- **Vestiário:** silhueta feminina ou masculina, dez tons de pele, doze penteados e roupa à escolha, de saia rodada a jardineira, num espelho que gira. Abre pela capa e pela **Pausa**, e em roda todos veem você assim.
+- **Quem estava na capa:** a coruja chegou ao mundo de verdade, e a onça tem corpo e modos novos. De vez em quando, levante a vista.
+- **Beira d'água:** capivara e jacaré aprenderam a dividir a mesma margem. Vale a pena sentar e olhar.
+- **Vilas e aldeias refeitas:** casa, quintal, rua e praça em peças que se combinam, cada uma na altura do seu chão. São menos e mais variadas: achar uma volta a ser um acontecimento.
+- **Para quem constrói:** duas portas lado a lado abrem juntas, e a tora se deita conforme a face em que você clica.
 
-- **Vilas novas:** quatro jeitos de vila, da palafita na água ao arraial de taipa, cada uma assentada no terreno em que nasceu. Algumas têm capelinha e cemitério.
-- **Aldeias:** quatro desenhos, inspirados em como moram povos de verdade do Xingu, do Cerrado, das várzeas e da serra. A terra em volta é deles: chegue com respeito.
-- **Gente nova e balões de fala:** quem cura, quem vive do rio e quem só está de passagem. Cada terra tem o seu jeito de falar, e o que se diz aparece em cima da cabeça de quem disse.
-- **Sentar e dormir com calma:** banco, degrau e tronco deitado servem de assento, e na rede os olhos se fecham aos poucos.
-- **Modo foto:** uma câmera solta, com lente, distância e linhas de terços. No celular, a foto vai para a galeria.
-- **Mais corpo em tudo:** nuvens com volume em três níveis, armas e vara em três dimensões na mão, tocha que se inclina na parede e lampião que pende do teto.
+O que é novo na terra nasce só onde o seu mundo ainda não mostrou. Ande para longe, ou comece outro: o que você já construiu e conheceu fica como está.
 
-Vila e aldeia novas nascem só em terra que o seu mundo ainda não mostrou. Ande para longe, ou comece outro: o que você já construiu e conheceu fica como está.
-
-| ![Vila de palafitas num braço de rio do pantanal, com telhados de telha e ipês-roxos em volta](imagens/vila.jpg) | ![Aldeia no cerrado ao cair da noite: gente sentada em roda, em volta do fogo](imagens/aldeia.jpg) |
+| ![Vestiário: a pessoa no espelho, de flor no cabelo e saia rodada, e as escolhas de roupa ao lado](imagens/vestiario.jpg) | ![Capivaras deitadas ao sol na beira da água, ao lado de um jacaré](imagens/margem.jpg) |
 |---|---|
-| ![Praça de vila à noite, com bandeirinhas, capela e gente em volta da fogueira](imagens/praca.jpg) | ![Um contador de causos sentado na praça da vila, com um balão de fala em cima da cabeça](imagens/balao.jpg) |
-| ![Modo foto: a câmera solta, com as réguas de lente e distância embaixo](imagens/modo_foto.jpg) | ![A capa no celular](imagens/capa_celular.jpg) |
+| ![Vila de palafitas vista do alto: casas de telha e madeira sobre a água](imagens/vila.jpg) | ![Aldeia: casas de palha em volta do terreiro](imagens/aldeia.jpg) |
+| ![Praça de vila ao cair da tarde, com gente sentada em volta do fogo e a capela ao fundo](imagens/praca.jpg) | ![O Vestiário no celular](imagens/vestiario_celular.jpg) |
 
 A lista inteira está na [página da versão](https://github.com/GelimTH/mundareu-releases/releases/latest).
 
-## Antes disso, em Vida no Mato
+## Antes disso
 
+- **1.4.0, O Mato Escuta:** as primeiras aldeias, gente nova nas vilas, balões de fala, banco e tronco que servem de assento, modo foto e nuvens com volume.
 - **1.3.8:** botões de toque que se arrastam para onde o dedo alcança, cruz no meio da tela em qualquer modo e pulo automático.
 - **1.3.7:** o Mundaréu no celular, na mesma roda do computador, com três jeitos de jogar com os dedos.
 - **1.3.6:** biomas extensos para quem quer terra maior, conversa com histórico, fogo amigo se a roda quiser e uma leva de consertos.
@@ -72,8 +70,9 @@ A lista inteira está na [página da versão](https://github.com/GelimTH/mundare
 - **1.3.2:** árvores redesenhadas, com um jeito para cada espécie.
 - **1.3.0:** carinho e filhotes para os bichos que você amansar, bicho que repara em bicho, formigueiros vivos, boto-cor-de-rosa nos rios e capa animada.
 
-| ![No celular: alavanca de corda, botões de madeira e a cruz no meio da tela](imagens/hud_celular.jpg) | ![Personalizar HUD: um botão escolhido, com as réguas de tamanho e opacidade](imagens/personalizar_celular.jpg) |
+| ![Um contador de causos sentado na praça da vila, com um balão de fala em cima da cabeça](imagens/balao.jpg) | ![Modo foto: a câmera solta, com as réguas de lente e distância embaixo](imagens/modo_foto.jpg) |
 |---|---|
+| ![No celular: alavanca de corda, botões de madeira e a cruz no meio da tela](imagens/hud_celular.jpg) | ![Personalizar HUD: um botão escolhido, com as réguas de tamanho e opacidade](imagens/personalizar_celular.jpg) |
 | ![A conversa aberta: falas de cada pessoa, avisos do jogo e o campo de escrever](imagens/conversa.jpg) | ![Novo mundo: modo, dificuldade e a escolha entre a terra de sempre e os biomas extensos](imagens/terra.jpg) |
 | ![Entrar em rede: rodas achadas na rede, com nome do mundo, quem abriu, gente, sinal e cadeado](imagens/entrar.jpg) | ![Folha Voz das Configurações, com o teste do microfone](imagens/voz.jpg) |
 | ![Guia "Como se joga" em abas, com cartões ilustrados](imagens/guia.jpg) | ![Laudo do teste de desempenho, com as quatro cenas e o conselho de nível](imagens/desempenho.jpg) |
@@ -101,7 +100,7 @@ Você acorda numa rede, no meio do mato, com um folheto de cordel em branco no b
 1. Quem tem o mundo abre a Pausa e escolhe **Abrir para a rede**.
 2. Os outros, na capa, escolhem **Entrar em rede**. Na mesma rede, de casa ou por Radmin, ZeroTier e parecidos, a roda já está na lista; por túnel com endereço próprio, como o Playit, use **Conexão direta**.
 
-Cabem até oito pessoas, no PC ou no celular, e todas precisam da mesma versão, no caso a 1.4.0. Se a roda não aparecer na lista, a **Conexão direta** entra do mesmo jeito, com o endereço que a folha de quem abriu mostra. O chat de voz é opcional e, por enquanto, só no PC: cada um liga o seu na Pausa.
+Cabem até oito pessoas, no PC ou no celular, e todas precisam da mesma versão, no caso a 1.4.1. Se a roda não aparecer na lista, a **Conexão direta** entra do mesmo jeito, com o endereço que a folha de quem abriu mostra. O chat de voz é opcional e, por enquanto, só no PC: cada um liga o seu na Pausa.
 
 ![No computador: quem entrou pelo celular está ali, de camisa azul, e fala na conversa](imagens/junto_pc.jpg)
 
