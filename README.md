@@ -4,7 +4,7 @@
 
 Sandbox de voxels em primeira pessoa, brasileiro da raiz à copa, para jogar só ou em roda de até oito pessoas. No computador, um arquivo só, para Windows 10 e 11 de 64 bits, sem instalar nada. No celular, um APK para Android. Os dois jogam juntos, no mesmo mundo.
 
-**Baixar o Mundaréu 1.4.3: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
+**Baixar o Mundaréu 1.4.4: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
 
 [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
 
@@ -41,22 +41,21 @@ Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. F
 
 No celular, o mesmo aviso chama o navegador, que baixa o arquivo novo. Toque nele: entra por cima do velho, com os mundos no lugar. Não desinstale para atualizar, porque desinstalar apaga os mundos.
 
-## O que há de novo na 1.4.3
+## O que há de novo na 1.4.4
 
-- **Pontes suspensas:** alguns vales da serra de basalto agora se atravessam a pé. Aparecem em terra que você ainda não viu.
-- **Arca sem trabalho:** pegar tudo, guardar semelhantes, guardar tudo e organizar, no mouse, no controle e no dedo.
-- **Acessibilidade:** folha própria nas Configurações para acalmar distorção, tremor, trancos e balanço.
-- **Mapa que aponta:** o lugar indicado por um viajante ganha marca própria, brilho e um botão que centraliza o mapa nele.
-- **Consertos:** nada se perde ao fabricar de mochila cheia, entradas e escadas livres em vilas e aldeias novas, cabelos que acompanham a cabeça e roda mais segura.
+- **Mesa de comer:** três tábuas e dois gravetos na bancada. Com comida na mão, um toque põe um prato, até quatro; de mão vazia, você se serve.
+- **Comer junto:** sentado, a mesma comida rende mais, e com mais alguém sentado em volta todos levantam descansados. Em rede, cada um vê o que o outro serviu.
+- **Casas mobiliadas:** nas vilas de terra que você ainda não viu, a mesa da casa é de verdade.
+- **Arca e cesto em desenho:** as quatro ações de uma vez só viraram ícones pequenos, com o nome no ponteiro, no foco do controle ou no dedo parado.
 
-| ![Ponte suspensa de madeira, com lampiões nos esteios, sobre um vale de basalto](imagens/ponte.jpg) | ![Arca aberta com os botões Pegar tudo, Guardar semelhantes, Guardar tudo e Organizar](imagens/arca.jpg) |
+| ![Mesa comprida de madeira com dois pratos servidos e um banco diante dela](imagens/mesa.jpg) | ![Arca aberta com quatro ícones no pé da folha e o nome de um deles à vista](imagens/arca.jpg) |
 |---|---|
-| ![Praça de vila com a igreja ao fundo e a entrada livre](imagens/entrada.jpg) | ![Folha Acessibilidade das Configurações](imagens/acessibilidade.jpg) |
 
 A lista inteira está na [página da versão](https://github.com/GelimTH/mundareu-releases/releases/latest).
 
 ## Antes disso
 
+- **1.4.3:** pontes suspensas na serra de basalto, arca sem trabalho, folha de acessibilidade e mapa que aponta o lugar indicado.
 - **1.4.2:** barba, bonés e roupas novas no Vestiário, rocha redesenhada, Pedregulho e calor e frio que se explicam.
 - **1.4.1:** o Vestiário, a coruja e a onça no mundo, capivara e jacaré na mesma margem, vilas e aldeias refeitas, porta em par e tora deitada.
 - **1.4.0, O Mato Escuta:** as primeiras aldeias, gente nova nas vilas, balões de fala, banco e tronco que servem de assento, modo foto e nuvens com volume.
@@ -69,8 +68,9 @@ A lista inteira está na [página da versão](https://github.com/GelimTH/mundare
 - **1.3.2:** árvores redesenhadas, com um jeito para cada espécie.
 - **1.3.0:** carinho e filhotes para os bichos que você amansar, bicho que repara em bicho, formigueiros vivos, boto-cor-de-rosa nos rios e capa animada.
 
-| ![Doze moradores de barba, boné, boina, colete, suspensório e bermuda](imagens/vestiario_novos.jpg) | ![Pedregulho, pedra lavrada e rocha, lado a lado](imagens/pedras.jpg) |
+| ![Ponte suspensa de madeira, com lampiões nos esteios, sobre um vale de basalto](imagens/ponte.jpg) | ![Praça de vila com a igreja ao fundo e a entrada livre](imagens/entrada.jpg) |
 |---|---|
+| ![Doze moradores de barba, boné, boina, colete, suspensório e bermuda](imagens/vestiario_novos.jpg) | ![Pedregulho, pedra lavrada e rocha, lado a lado](imagens/pedras.jpg) |
 | ![Vestiário: a pessoa no espelho, de flor no cabelo e saia rodada, e as escolhas de roupa ao lado](imagens/vestiario.jpg) | ![Capivaras deitadas ao sol na beira da água, ao lado de um jacaré](imagens/margem.jpg) |
 | ![Vila de palafitas vista do alto: casas de telha e madeira sobre a água](imagens/vila.jpg) | ![Aldeia: casas de palha em volta do terreiro](imagens/aldeia.jpg) |
 | ![Praça de vila ao cair da tarde, com gente sentada em volta do fogo e a capela ao fundo](imagens/praca.jpg) | ![O Vestiário no celular](imagens/vestiario_celular.jpg) |
@@ -103,7 +103,7 @@ Você acorda numa rede, no meio do mato, com um folheto de cordel em branco no b
 1. Quem tem o mundo abre a Pausa e escolhe **Abrir para a rede**.
 2. Os outros, na capa, escolhem **Entrar em rede**. Na mesma rede, de casa ou por Radmin, ZeroTier e parecidos, a roda já está na lista; por túnel com endereço próprio, como o Playit, use **Conexão direta**.
 
-Cabem até oito pessoas, no PC ou no celular, e todas precisam da mesma versão, no caso a 1.4.3. Se a roda não aparecer na lista, a **Conexão direta** entra do mesmo jeito, com o endereço que a folha de quem abriu mostra. O chat de voz é opcional e, por enquanto, só no PC: cada um liga o seu na Pausa.
+Cabem até oito pessoas, no PC ou no celular, e todas precisam da mesma versão, no caso a 1.4.4. Se a roda não aparecer na lista, a **Conexão direta** entra do mesmo jeito, com o endereço que a folha de quem abriu mostra. O chat de voz é opcional e, por enquanto, só no PC: cada um liga o seu na Pausa.
 
 ![No computador: quem entrou pelo celular está ali, de camisa azul, e fala na conversa](imagens/junto_pc.jpg)
 
