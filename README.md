@@ -4,7 +4,7 @@
 
 Sandbox de voxels em primeira pessoa, brasileiro da raiz à copa, para jogar só ou em roda de até oito pessoas. No computador, um arquivo só, para Windows 10 e 11 de 64 bits, sem instalar nada. No celular, um APK para Android. Os dois jogam juntos, no mesmo mundo.
 
-**Baixar o Mundaréu 1.4.1: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
+**Baixar o Mundaréu 1.4.2: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
 
 [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
 
@@ -41,25 +41,22 @@ Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. F
 
 No celular, o mesmo aviso chama o navegador, que baixa o arquivo novo. Toque nele: entra por cima do velho, com os mundos no lugar. Não desinstale para atualizar, porque desinstalar apaga os mundos.
 
-## O que há de novo na 1.4.1
+## O que há de novo na 1.4.2
 
-- **Vestiário:** silhueta feminina ou masculina, dez tons de pele, doze penteados e roupa à escolha, de saia rodada a jardineira, num espelho que gira. Abre pela capa e pela **Pausa**, e em roda todos veem você assim.
-- **Quem estava na capa:** a coruja chegou ao mundo de verdade, e a onça tem corpo e modos novos. De vez em quando, levante a vista.
-- **Beira d'água:** capivara e jacaré aprenderam a dividir a mesma margem. Vale a pena sentar e olhar.
-- **Vilas e aldeias refeitas:** casa, quintal, rua e praça em peças que se combinam, cada uma na altura do seu chão. São menos e mais variadas: achar uma volta a ser um acontecimento.
-- **Para quem constrói:** duas portas lado a lado abrem juntas, e a tora se deita conforme a face em que você clica.
+- **Vestiário masculino:** barba de cinco jeitos, degradê, topete, moicano e dreads, camiseta, colete, bermuda, suspensório, boné, boina e mais.
+- **Pedra de cara nova:** a rocha das serras foi redesenhada, e chegou o **Pedregulho**, que se faz à mão com quatro pedras, para muro, piso e fundação.
+- **Calor e frio se explicam:** ao lado do aviso, a tela diz o que fazer.
+- **Noite Áspera:** nessa dificuldade, a noite no mato agora aperta de verdade. Calma e Padrão ficam como eram.
+- **Consertos:** quem persegue cansa e volta para casa, e tocha apagada só acende com fogo.
 
-O que é novo na terra nasce só onde o seu mundo ainda não mostrou. Ande para longe, ou comece outro: o que você já construiu e conheceu fica como está.
-
-| ![Vestiário: a pessoa no espelho, de flor no cabelo e saia rodada, e as escolhas de roupa ao lado](imagens/vestiario.jpg) | ![Capivaras deitadas ao sol na beira da água, ao lado de um jacaré](imagens/margem.jpg) |
+| ![Doze moradores de barba, boné, boina, colete, suspensório e bermuda](imagens/vestiario_novos.jpg) | ![Pedregulho, pedra lavrada e rocha, lado a lado](imagens/pedras.jpg) |
 |---|---|
-| ![Vila de palafitas vista do alto: casas de telha e madeira sobre a água](imagens/vila.jpg) | ![Aldeia: casas de palha em volta do terreiro](imagens/aldeia.jpg) |
-| ![Praça de vila ao cair da tarde, com gente sentada em volta do fogo e a capela ao fundo](imagens/praca.jpg) | ![O Vestiário no celular](imagens/vestiario_celular.jpg) |
 
 A lista inteira está na [página da versão](https://github.com/GelimTH/mundareu-releases/releases/latest).
 
 ## Antes disso
 
+- **1.4.1:** o Vestiário, a coruja e a onça no mundo, capivara e jacaré na mesma margem, vilas e aldeias refeitas, porta em par e tora deitada.
 - **1.4.0, O Mato Escuta:** as primeiras aldeias, gente nova nas vilas, balões de fala, banco e tronco que servem de assento, modo foto e nuvens com volume.
 - **1.3.8:** botões de toque que se arrastam para onde o dedo alcança, cruz no meio da tela em qualquer modo e pulo automático.
 - **1.3.7:** o Mundaréu no celular, na mesma roda do computador, com três jeitos de jogar com os dedos.
@@ -70,8 +67,11 @@ A lista inteira está na [página da versão](https://github.com/GelimTH/mundare
 - **1.3.2:** árvores redesenhadas, com um jeito para cada espécie.
 - **1.3.0:** carinho e filhotes para os bichos que você amansar, bicho que repara em bicho, formigueiros vivos, boto-cor-de-rosa nos rios e capa animada.
 
-| ![Um contador de causos sentado na praça da vila, com um balão de fala em cima da cabeça](imagens/balao.jpg) | ![Modo foto: a câmera solta, com as réguas de lente e distância embaixo](imagens/modo_foto.jpg) |
+| ![Vestiário: a pessoa no espelho, de flor no cabelo e saia rodada, e as escolhas de roupa ao lado](imagens/vestiario.jpg) | ![Capivaras deitadas ao sol na beira da água, ao lado de um jacaré](imagens/margem.jpg) |
 |---|---|
+| ![Vila de palafitas vista do alto: casas de telha e madeira sobre a água](imagens/vila.jpg) | ![Aldeia: casas de palha em volta do terreiro](imagens/aldeia.jpg) |
+| ![Praça de vila ao cair da tarde, com gente sentada em volta do fogo e a capela ao fundo](imagens/praca.jpg) | ![O Vestiário no celular](imagens/vestiario_celular.jpg) |
+| ![Um contador de causos sentado na praça da vila, com um balão de fala em cima da cabeça](imagens/balao.jpg) | ![Modo foto: a câmera solta, com as réguas de lente e distância embaixo](imagens/modo_foto.jpg) |
 | ![No celular: alavanca de corda, botões de madeira e a cruz no meio da tela](imagens/hud_celular.jpg) | ![Personalizar HUD: um botão escolhido, com as réguas de tamanho e opacidade](imagens/personalizar_celular.jpg) |
 | ![A conversa aberta: falas de cada pessoa, avisos do jogo e o campo de escrever](imagens/conversa.jpg) | ![Novo mundo: modo, dificuldade e a escolha entre a terra de sempre e os biomas extensos](imagens/terra.jpg) |
 | ![Entrar em rede: rodas achadas na rede, com nome do mundo, quem abriu, gente, sinal e cadeado](imagens/entrar.jpg) | ![Folha Voz das Configurações, com o teste do microfone](imagens/voz.jpg) |
@@ -100,7 +100,7 @@ Você acorda numa rede, no meio do mato, com um folheto de cordel em branco no b
 1. Quem tem o mundo abre a Pausa e escolhe **Abrir para a rede**.
 2. Os outros, na capa, escolhem **Entrar em rede**. Na mesma rede, de casa ou por Radmin, ZeroTier e parecidos, a roda já está na lista; por túnel com endereço próprio, como o Playit, use **Conexão direta**.
 
-Cabem até oito pessoas, no PC ou no celular, e todas precisam da mesma versão, no caso a 1.4.1. Se a roda não aparecer na lista, a **Conexão direta** entra do mesmo jeito, com o endereço que a folha de quem abriu mostra. O chat de voz é opcional e, por enquanto, só no PC: cada um liga o seu na Pausa.
+Cabem até oito pessoas, no PC ou no celular, e todas precisam da mesma versão, no caso a 1.4.2. Se a roda não aparecer na lista, a **Conexão direta** entra do mesmo jeito, com o endereço que a folha de quem abriu mostra. O chat de voz é opcional e, por enquanto, só no PC: cada um liga o seu na Pausa.
 
 ![No computador: quem entrou pelo celular está ali, de camisa azul, e fala na conversa](imagens/junto_pc.jpg)
 
