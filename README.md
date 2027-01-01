@@ -4,7 +4,7 @@
 
 Sandbox de voxels em primeira pessoa, brasileiro da raiz à copa, para jogar só ou em roda de até oito pessoas. No computador, um arquivo só, para Windows 10 e 11 de 64 bits, sem instalar nada. No celular, um APK para Android. Os dois jogam juntos, no mesmo mundo.
 
-**Baixar o Mundaréu 1.4.5: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
+**Baixar o Mundaréu 1.4.6: [para Windows](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.exe) · [para Android](https://github.com/GelimTH/mundareu-releases/releases/latest/download/mundareu.apk)**
 
 [Novidades desta versão](https://github.com/GelimTH/mundareu-releases/releases/latest) · [Como se joga](https://github.com/GelimTH/mundareu-releases/releases/latest/download/JOGAR.md)
 
@@ -41,7 +41,15 @@ Vindo da 1.2.0 ou de antes, pode ser que o jogo não reabra sozinho desta vez. F
 
 No celular, o mesmo aviso chama o navegador, que baixa o arquivo novo. Toque nele: entra por cima do velho, com os mundos no lugar. Não desinstale para atualizar, porque desinstalar apaga os mundos.
 
-## O que há de novo na 1.4.5
+## O que há de novo na 1.4.6
+
+Ao mergulhar, a vista se acostuma aos poucos. Espere quatro segundos e veja o que dá para distinguir no fundo do rio.
+
+O barco vazio espera por você. Quem rema vê as mãos acompanhando o cabo, inclusive em roda. Em terra nova, as aldeias ganham trilhas com degraus mais estreitos e as pontes suspensas ficam mais distantes umas das outras.
+
+![Duas pessoas remando na canoa](imagens/canoa_146.png)
+
+### Também na 1.4.5
 
 - **Engenho das Duas Lidas:** uma oficina de telhas de barro espera por você no Cerrado de Chapada. Experimente as máquinas a sós ou em roda.
 
@@ -111,7 +119,7 @@ Você acorda numa rede, no meio do mato, com um folheto de cordel em branco no b
 1. Quem tem o mundo abre a Pausa e escolhe **Abrir para a rede**.
 2. Os outros, na capa, escolhem **Entrar em rede**. Na mesma rede, de casa ou por Radmin, ZeroTier e parecidos, a roda já está na lista; por túnel com endereço próprio, como o Playit, use **Conexão direta**.
 
-Cabem até oito pessoas, no PC ou no celular, e todas precisam da mesma versão, no caso a 1.4.5. Se a roda não aparecer na lista, a **Conexão direta** entra do mesmo jeito, com o endereço que a folha de quem abriu mostra. O chat de voz é opcional e, por enquanto, só no PC: cada um liga o seu na Pausa.
+Cabem até oito pessoas, no PC ou no celular, e todas precisam da mesma versão, no caso a 1.4.6. Se a roda não aparecer na lista, a **Conexão direta** entra do mesmo jeito, com o endereço que a folha de quem abriu mostra. O chat de voz é opcional e, por enquanto, só no PC: cada um liga o seu na Pausa.
 
 ![No computador: quem entrou pelo celular está ali, de camisa azul, e fala na conversa](imagens/junto_pc.jpg)
 
